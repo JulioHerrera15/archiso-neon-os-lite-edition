@@ -1,0 +1,20 @@
+#!/bin/bash
+# Script personalizado para iniciar sesión XFCE
+
+# Configurar variables de entorno
+export XDG_SESSION_DESKTOP=xfce
+export XDG_CURRENT_DESKTOP=XFCE
+export DESKTOP_SESSION=xfce
+export XDG_SESSION_CLASS=user
+export XDG_SESSION_TYPE=x11
+
+# Configurar DBUS si no está disponible
+if [ -z "$DBUS_SESSION_BUS_ADDRESS" ]; then
+    eval $(dbus-launch --sh-syntax --exit-with-session)
+fi
+
+# Log de inicio
+echo "$(date): Iniciando sesión XFCE para $USER" >> /var/log/xfce-session.log
+
+# Iniciar XFCE
+exec startxfce4

@@ -1,0 +1,56 @@
+/* Paleta basada en el logo: azul (#00b6ef), verde (#00ff3c), negro (#101c10), blanco (#ffffff) */
+
+QWidget {
+    background-color: #101c10;
+    color: #ffffff;
+    font-family: "Montserrat", "Arial", sans-serif;
+}
+
+QPushButton {
+    background-color: #00b6ef;
+    color: #ffffff;
+    border-radius: 6px;
+    padding: 6px 18px;
+    font-weight: bold;
+}
+
+QPushButton:hover {
+    background-color: #00ff3c;
+    color: #101c10;
+}
+
+QLineEdit, QComboBox, QTextEdit {
+    background-color: #181f1a;
+    color: #ffffff;
+    border: 1px solid #00b6ef;
+    border-radius: 4px;
+}
+
+QLabel#title, QLabel#header {
+    color: #00ff3c;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+QProgressBar {
+    background-color: #181f1a;
+    border: 1px solid #00b6ef;
+    border-radius: 4px;
+    text-align: center;
+    color: #00b6ef;
+}
+
+QProgressBar::chunk {
+    background-color: #00ff3c;
+    border-radius: 4px;
+}
+
+QTabBar::tab:selected {
+    background: #00b6ef;
+    color: #101c10;
+}
+
+QTabBar::tab:!selected {
+    background: #181f1a;
+    color: #ffffff;
+}

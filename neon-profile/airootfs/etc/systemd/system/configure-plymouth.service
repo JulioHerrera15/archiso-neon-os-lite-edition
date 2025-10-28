@@ -1,0 +1,11 @@
+[Unit]
+Description=Configure Plymouth Theme for neon OS
+Before=getty@tty1.service
+
+[Service]
+Type=oneshot
+ExecStart=/bin/bash -c "plymouth-set-default-theme neonos && echo 'Theme=neonos' > /etc/plymouth/plymouthd.conf"
+RemainAfterExit=true
+
+[Install]
+WantedBy=multi-user.target

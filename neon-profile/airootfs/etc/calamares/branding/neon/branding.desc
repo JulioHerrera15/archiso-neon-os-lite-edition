@@ -1,0 +1,43 @@
+---
+componentName: neon
+
+welcomeStyleCalamares: false
+welcomeExpandingLogo: true
+windowExpanding: normal
+windowSize: 800px,520px
+windowPlacement: center
+sidebar: widget
+navigation: widget
+
+strings:
+    productName: "neon OS Lite Edition"
+    shortProductName: neon
+    version: "2025"
+    shortVersion: "2025"
+    versionedName: "neon OS Lite Edition 2025"
+    shortVersionedName: "neon 2025"
+    bootloaderEntryName: neon
+    productUrl: ""
+    supportUrl: ""
+    knownIssuesUrl: ""
+    releaseNotesUrl: ""
+    donateUrl: ""
+
+images:
+    productIcon: "product.png"
+    productLogo: "product-logo.png"
+    productWelcome: "welcome.png"
+
+style:
+    SidebarBackground: "#1A4D6D"
+    SidebarText: "#FFFFFF"
+    SidebarTextCurrent: "#FFFFFF"
+    SidebarBackgroundCurrent: "#00D084"
+
+slideshow: "slideshow.qml"
+slideshowAPI: 2
+
+uploadServer:
+    type: "none"
+    url: ""
+    sizeLimit: -1

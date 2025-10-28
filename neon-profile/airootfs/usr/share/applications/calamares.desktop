@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Install neon OS Lite Edition
+Name[es]=Instalar neon OS Lite Edition
+Comment=Install neon OS Lite Edition to your computer
+Comment[es]=Instalar neon OS Lite Edition en tu computadora
+Exec=/usr/local/bin/calamares-launcher
+Icon=neon-calamares
+Terminal=false
+Categories=System;

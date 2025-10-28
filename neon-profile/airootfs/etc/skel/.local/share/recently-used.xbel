@@ -1,0 +1,531 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xbel version="1.0"
+      xmlns:bookmark="http://www.freedesktop.org/standards/desktop-bookmarks"
+      xmlns:mime="http://www.freedesktop.org/standards/shared-mime-info"
+>
+  <bookmark href="file:///home/neon/Descargas/neon-OS-Lite-Edition-Logo-A%20ico.ico" added="2025-09-11T02:19:39.073204Z" modified="2025-09-11T02:19:39.073208Z" visited="2025-09-11T02:19:39.073205Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/vnd.microsoft.icon"/>
+        <bookmark:applications>
+          <bookmark:application name="Firefox" exec="&apos;firefox %u&apos;" modified="2025-09-11T02:19:39.073205Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/neon/Descargas/Wallpaper.jpg" added="2025-09-11T03:26:24.347830Z" modified="2025-09-11T03:26:24.347835Z" visited="2025-09-11T03:26:24.347830Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/jpeg"/>
+        <bookmark:applications>
+          <bookmark:application name="Firefox" exec="&apos;firefox %u&apos;" modified="2025-09-11T03:26:24.347832Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/neon/Descargas/warp-terminal-v0.2025.09.10.08.11.stable_01-1-x86_64.pkg.tar.zst" added="2025-09-17T18:31:14.514448Z" modified="2025-09-17T18:31:14.514451Z" visited="2025-09-17T18:31:14.514448Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/x-zstd-compressed-tar"/>
+        <bookmark:applications>
+          <bookmark:application name="Firefox" exec="&apos;firefox %u&apos;" modified="2025-09-17T18:31:14.514450Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/neon/archiso-neon/neon-profile/syslinux/archiso_head.cfg" added="2025-09-18T00:44:59.653919Z" modified="2025-09-22T03:16:22.811116Z" visited="2025-09-18T00:44:59.653919Z">
+    <desc>Language: ; Encoding: UTF-8; Cursor: 0:0;</desc>
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:groups>
+          <bookmark:group>Mousepad</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Thunar" exec="&apos;Thunar %u&apos;" modified="2025-09-22T03:16:18.543781Z" count="2"/>
+          <bookmark:application name="Mousepad" exec="&apos;mousepad %u&apos;" modified="2025-09-22T03:16:22.811093Z" count="4"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/neon/archiso-neon/neon-profile/syslinux/archiso_pxe.cfg" added="2025-09-18T00:45:09.407872Z" modified="2025-09-18T00:45:11.731860Z" visited="2025-09-18T00:45:09.407873Z">
+    <desc>Language: ; Encoding: UTF-8; Cursor: 0:0;</desc>
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:groups>
+          <bookmark:group>Mousepad</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Mousepad" exec="&apos;mousepad %u&apos;" modified="2025-09-18T00:45:11.731857Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/neon/archiso-neon/neon-profile/syslinux/archiso_pxe-linux.cfg" added="2025-09-18T00:45:12.673365Z" modified="2025-09-18T00:45:15.816668Z" visited="2025-09-18T00:45:12.673366Z">
+    <desc>Language: ; Encoding: UTF-8; Cursor: 0:0;</desc>
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:groups>
+          <bookmark:group>Mousepad</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Mousepad" exec="&apos;mousepad %u&apos;" modified="2025-09-18T00:45:15.816666Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/neon/archiso-neon/neon-profile/syslinux/syslinux.cfg" added="2025-09-18T00:45:17.477344Z" modified="2025-09-22T03:19:46.710141Z" visited="2025-09-18T00:45:17.477345Z">
+    <desc>Language: ; Encoding: UTF-8; Cursor: 0:0;</desc>
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:groups>
+          <bookmark:group>Mousepad</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Mousepad" exec="&apos;mousepad %u&apos;" modified="2025-09-22T03:19:46.710118Z" count="6"/>
+          <bookmark:application name="Thunar" exec="&apos;Thunar %u&apos;" modified="2025-09-22T03:19:41.523764Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/neon/archiso-neon/neon-profile/grub/grub.cfg" added="2025-09-18T00:45:24.287415Z" modified="2025-09-22T03:13:39.363959Z" visited="2025-09-18T00:45:24.287416Z">
+    <desc>Language: ; Encoding: UTF-8; Cursor: 59:31;</desc>
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:groups>
+          <bookmark:group>Mousepad</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Mousepad" exec="&apos;mousepad %u&apos;" modified="2025-09-22T03:13:39.363936Z" count="4"/>
+          <bookmark:application name="Thunar" exec="&apos;Thunar %u&apos;" modified="2025-09-22T03:13:07.311846Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/neon/archiso-neon/neon-profile/grub/loopback.cfg" added="2025-09-18T00:46:16.082193Z" modified="2025-09-22T03:16:05.290093Z" visited="2025-09-18T00:46:16.082193Z">
+    <desc>Language: ; Encoding: UTF-8; Cursor: 36:31;</desc>
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:groups>
+          <bookmark:group>Mousepad</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Mousepad" exec="&apos;mousepad %u&apos;" modified="2025-09-22T03:16:05.290072Z" count="4"/>
+          <bookmark:application name="Thunar" exec="&apos;Thunar %u&apos;" modified="2025-09-22T03:15:30.600479Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/neon/.config/xfce4/desktop/icons.screen0.yaml" added="2025-09-18T00:56:19.115250Z" modified="2025-09-18T00:56:22.744700Z" visited="2025-09-18T00:56:19.115251Z">
+    <desc>Language: ; Encoding: UTF-8; Cursor: 0:0;</desc>
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:groups>
+          <bookmark:group>Mousepad</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Mousepad" exec="&apos;mousepad %u&apos;" modified="2025-09-18T00:56:22.744698Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/neon/.config/xfce4/xfce4-screenshooter" added="2025-09-18T00:56:32.484920Z" modified="2025-09-18T00:56:34.729005Z" visited="2025-09-18T00:56:32.484921Z">
+    <desc>Language: ; Encoding: UTF-8; Cursor: 0:0;</desc>
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:groups>
+          <bookmark:group>Mousepad</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Mousepad" exec="&apos;mousepad %u&apos;" modified="2025-09-18T00:56:34.729004Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/neon/Downloads/neonOS-logo.png" added="2025-09-18T01:05:49.923179Z" modified="2025-09-18T01:05:51.195999Z" visited="2025-09-18T01:05:49.923199Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="Firefox" exec="&apos;firefox %u&apos;" modified="2025-09-18T01:05:51.195975Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/neon/Descargas/neon%20OS%20Lite%20Edition%20Full%20Logo%20Black.png" added="2025-09-22T02:16:34.008210Z" modified="2025-09-22T02:16:34.008289Z" visited="2025-09-22T02:16:34.008236Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="Firefox" exec="&apos;firefox %u&apos;" modified="2025-09-22T02:16:34.008262Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/neon/Descargas/neon%20OS%20Lite%20Edition%20Full%20Logo%20White.png" added="2025-09-22T02:16:38.406000Z" modified="2025-09-22T02:16:38.406066Z" visited="2025-09-22T02:16:38.406021Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="Firefox" exec="&apos;firefox %u&apos;" modified="2025-09-22T02:16:38.406043Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///usr/share/grub/grub-mkconfig_lib" added="2025-09-22T03:01:19.918478Z" modified="2025-09-22T03:01:30.431129Z" visited="2025-09-22T03:01:19.918498Z">
+    <desc>Language: ; Encoding: UTF-8; Cursor: 0:0;</desc>
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:groups>
+          <bookmark:group>Mousepad</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Thunar" exec="&apos;Thunar %u&apos;" modified="2025-09-22T03:01:19.918519Z" count="1"/>
+          <bookmark:application name="Mousepad" exec="&apos;mousepad %u&apos;" modified="2025-09-22T03:01:30.431108Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///boot/grub/grub.cfg" added="2025-09-22T03:03:47.587358Z" modified="2025-09-22T03:04:04.696641Z" visited="2025-09-22T03:03:47.587377Z">
+    <desc>Language: ; Encoding: UTF-8; Cursor: 0:0;</desc>
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:groups>
+          <bookmark:group>Mousepad</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Thunar" exec="&apos;Thunar %u&apos;" modified="2025-09-22T03:03:47.587397Z" count="1"/>
+          <bookmark:application name="Mousepad" exec="&apos;mousepad %u&apos;" modified="2025-09-22T03:04:04.696620Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/neon/archiso-neon/neon-profile/airootfs/etc/hostname" added="2025-09-22T03:12:56.953352Z" modified="2025-09-22T03:13:00.018713Z" visited="2025-09-22T03:12:56.953371Z">
+    <desc>Language: ; Encoding: UTF-8; Cursor: 0:0;</desc>
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:groups>
+          <bookmark:group>Mousepad</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Thunar" exec="&apos;Thunar %u&apos;" modified="2025-09-22T03:12:56.953391Z" count="1"/>
+          <bookmark:application name="Mousepad" exec="&apos;mousepad %u&apos;" modified="2025-09-22T03:13:00.018689Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/neon/archiso-neon/neon-profile/syslinux/archiso_sys-linux.cfg" added="2025-09-22T03:16:25.121192Z" modified="2025-09-22T03:17:44.847611Z" visited="2025-09-22T03:16:25.121212Z">
+    <desc>Language: ; Encoding: UTF-8; Cursor: 16:31;</desc>
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:groups>
+          <bookmark:group>Mousepad</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Thunar" exec="&apos;Thunar %u&apos;" modified="2025-09-22T03:16:25.121232Z" count="1"/>
+          <bookmark:application name="Mousepad" exec="&apos;mousepad %u&apos;" modified="2025-09-22T03:17:44.847588Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/neon/archiso-neon/neon-profile/syslinux/archiso_tail.cfg" added="2025-09-22T03:18:58.084261Z" modified="2025-09-22T03:19:06.705162Z" visited="2025-09-22T03:18:58.084283Z">
+    <desc>Language: ; Encoding: UTF-8; Cursor: 0:0;</desc>
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:groups>
+          <bookmark:group>Mousepad</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Thunar" exec="&apos;Thunar %u&apos;" modified="2025-09-22T03:18:58.084307Z" count="1"/>
+          <bookmark:application name="Mousepad" exec="&apos;mousepad %u&apos;" modified="2025-09-22T03:19:06.705137Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/neon/Descargas/splash%20Lite%20Edition.png" added="2025-09-22T03:20:13.560610Z" modified="2025-09-22T03:20:13.563074Z" visited="2025-09-22T03:20:13.560633Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="Firefox" exec="&apos;firefox %u&apos;" modified="2025-09-22T03:20:13.560657Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/neon/archiso-neon" added="2025-09-24T19:10:01.226784Z" modified="2025-09-24T19:10:01.226787Z" visited="2025-09-24T19:10:01.226785Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="inode/directory"/>
+        <bookmark:applications>
+          <bookmark:application name="code" exec="&apos;code %u&apos;" modified="2025-09-24T19:10:01.226785Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///etc/hostname" added="2025-09-24T19:21:31.674108Z" modified="2025-09-24T19:21:34.812884Z" visited="2025-09-24T19:21:31.674109Z">
+    <desc>Language: ; Encoding: UTF-8; Cursor: 1:0;</desc>
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:groups>
+          <bookmark:group>Mousepad</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Thunar" exec="&apos;Thunar %u&apos;" modified="2025-09-24T19:21:31.674110Z" count="1"/>
+          <bookmark:application name="Mousepad" exec="&apos;mousepad %u&apos;" modified="2025-09-24T19:21:34.812882Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/neon/kernel" added="2025-09-24T19:24:26.744157Z" modified="2025-09-24T19:24:26.744162Z" visited="2025-09-24T19:24:26.744158Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="inode/directory"/>
+        <bookmark:applications>
+          <bookmark:application name="code" exec="&apos;code %u&apos;" modified="2025-09-24T19:24:26.744160Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/neon/archiso-neon/neon-profile/pacman.conf" added="2025-09-24T19:52:22.244287Z" modified="2025-09-24T20:39:43.768001Z" visited="2025-09-24T19:52:22.244288Z">
+    <desc>Language: ; Encoding: UTF-8; Cursor: 74:0;</desc>
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:groups>
+          <bookmark:group>Mousepad</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Thunar" exec="&apos;Thunar %u&apos;" modified="2025-09-24T19:52:22.244289Z" count="1"/>
+          <bookmark:application name="Mousepad" exec="&apos;mousepad %u&apos;" modified="2025-09-24T20:39:43.768000Z" count="4"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/neon/archiso-neon/neon-profile/airootfs/etc/os-release" added="2025-09-24T20:38:08.307218Z" modified="2025-09-24T20:38:10.732915Z" visited="2025-09-24T20:38:08.307219Z">
+    <desc>Language: ; Encoding: UTF-8; Cursor: 0:0;</desc>
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:groups>
+          <bookmark:group>Mousepad</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Mousepad" exec="&apos;mousepad %u&apos;" modified="2025-09-24T20:38:10.732913Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/neon/archiso-neon/neon-profile/packages.x86_64" added="2025-09-24T20:39:46.815188Z" modified="2025-09-29T20:24:07.496701Z" visited="2025-09-24T20:39:46.815188Z">
+    <desc>Language: ; Encoding: UTF-8; Cursor: 49:7;</desc>
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:groups>
+          <bookmark:group>Mousepad</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Mousepad" exec="&apos;mousepad %u&apos;" modified="2025-09-29T20:24:07.496700Z" count="8"/>
+          <bookmark:application name="Thunar" exec="&apos;Thunar %u&apos;" modified="2025-09-27T03:46:55.154461Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/neon/Descargas/alci.png" added="2025-09-24T21:32:36.840255Z" modified="2025-09-24T21:32:36.840521Z" visited="2025-09-24T21:32:36.840369Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="Firefox" exec="&apos;firefox %u&apos;" modified="2025-09-24T21:32:36.840496Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/neon/Descargas/neon%20OS%20Lite%20Edition%20Calam%20Installer%20icon.png" added="2025-09-24T21:32:41.481182Z" modified="2025-09-24T21:32:41.481248Z" visited="2025-09-24T21:32:41.481203Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="Firefox" exec="&apos;firefox %u&apos;" modified="2025-09-24T21:32:41.481225Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/neon/Descargas/Welcome%20to.png" added="2025-09-24T21:33:04.901944Z" modified="2025-09-24T21:33:04.902021Z" visited="2025-09-24T21:33:04.901968Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="Firefox" exec="&apos;firefox %u&apos;" modified="2025-09-24T21:33:04.901994Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///usr/share/archiso/configs/releng/airootfs/etc/mkinitcpio.conf.d/archiso.conf" added="2025-09-27T03:50:13.596993Z" modified="2025-09-27T03:50:18.128248Z" visited="2025-09-27T03:50:13.597011Z">
+    <desc>Language: ; Encoding: UTF-8; Cursor: 0:0;</desc>
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:groups>
+          <bookmark:group>Mousepad</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Thunar" exec="&apos;Thunar %u&apos;" modified="2025-09-27T03:50:13.597050Z" count="1"/>
+          <bookmark:application name="Mousepad" exec="&apos;mousepad %u&apos;" modified="2025-09-27T03:50:18.128229Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/neon/neon-config-center" added="2025-09-29T15:18:54.913868Z" modified="2025-09-29T15:18:54.913929Z" visited="2025-09-29T15:18:54.913887Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="inode/directory"/>
+        <bookmark:applications>
+          <bookmark:application name="code" exec="&apos;code %u&apos;" modified="2025-09-29T15:18:54.913907Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/neon/Desktop/Captura%20de%20pantalla_2025-09-29_16-03-20.png" added="2025-09-29T16:03:31.113750Z" modified="2025-09-29T16:03:31.113820Z" visited="2025-09-29T16:03:31.113770Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="xfce4-screenshooter" exec="&apos;xfce4-screenshooter %u&apos;" modified="2025-09-29T16:03:31.113800Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/neon/Desktop/Captura%20de%20pantalla_2025-09-29_16-05-09.png" added="2025-09-29T16:05:13.770708Z" modified="2025-09-29T16:05:13.770766Z" visited="2025-09-29T16:05:13.770727Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="xfce4-screenshooter" exec="&apos;xfce4-screenshooter %u&apos;" modified="2025-09-29T16:05:13.770746Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/neon/Descargas/settings.png" added="2025-09-29T17:24:59.800801Z" modified="2025-09-29T17:25:01.708335Z" visited="2025-09-29T17:24:59.800821Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="Firefox" exec="&apos;firefox %u&apos;" modified="2025-09-29T17:25:01.708313Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/neon/Descargas/light-wallpaper.jpg" added="2025-09-29T17:55:01.277950Z" modified="2025-09-29T17:55:01.278107Z" visited="2025-09-29T17:55:01.278065Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/jpeg"/>
+        <bookmark:applications>
+          <bookmark:application name="Firefox" exec="&apos;firefox %u&apos;" modified="2025-09-29T17:55:01.278086Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/neon/.config/gtk-3.0/gtk.css" added="2025-09-29T18:22:04.457880Z" modified="2025-09-29T18:28:28.316841Z" visited="2025-09-29T18:22:04.458074Z">
+    <desc>Language: ; Encoding: UTF-8; Cursor: 10:0;</desc>
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:groups>
+          <bookmark:group>Mousepad</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Thunar" exec="&apos;Thunar %u&apos;" modified="2025-09-29T18:22:04.458094Z" count="1"/>
+          <bookmark:application name="Mousepad" exec="&apos;mousepad %u&apos;" modified="2025-09-29T18:28:28.316814Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/neon/neon-config-center/assets/light.png" added="2025-09-29T18:29:06.432966Z" modified="2025-09-29T20:08:36.662712Z" visited="2025-09-29T18:29:06.432985Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="xfce4-screenshooter" exec="&apos;xfce4-screenshooter %u&apos;" modified="2025-09-29T20:08:36.662710Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///etc/lightdm/lightdm.conf" added="2025-09-29T19:29:26.366634Z" modified="2025-09-29T19:29:53.048764Z" visited="2025-09-29T19:29:26.366653Z">
+    <desc>Language: ; Encoding: UTF-8; Cursor: 121:14;</desc>
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:groups>
+          <bookmark:group>Mousepad</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Thunar" exec="&apos;Thunar %u&apos;" modified="2025-09-29T19:29:26.366673Z" count="1"/>
+          <bookmark:application name="Mousepad" exec="&apos;mousepad %u&apos;" modified="2025-09-29T19:29:53.048743Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///etc/lightdm/lightdm-gtk-greeter.conf" added="2025-09-29T19:29:55.244926Z" modified="2025-09-29T19:31:08.941844Z" visited="2025-09-29T19:29:55.244945Z">
+    <desc>Language: ; Encoding: UTF-8; Cursor: 64:31;</desc>
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:groups>
+          <bookmark:group>Mousepad</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Thunar" exec="&apos;Thunar %u&apos;" modified="2025-09-29T19:29:55.244964Z" count="1"/>
+          <bookmark:application name="Mousepad" exec="&apos;mousepad %u&apos;" modified="2025-09-29T19:31:08.941823Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/neon/archiso-neon/neon-profile/airootfs/usr/share/applications/archinstall.desktop" added="2025-09-29T20:15:07.021849Z" modified="2025-09-29T20:16:30.925064Z" visited="2025-09-29T20:15:07.021849Z">
+    <desc>Language: ; Encoding: UTF-8; Cursor: 16:0;</desc>
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:groups>
+          <bookmark:group>Mousepad</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Thunar" exec="&apos;Thunar %u&apos;" modified="2025-09-29T20:15:30.341377Z" count="2"/>
+          <bookmark:application name="Mousepad" exec="&apos;mousepad %u&apos;" modified="2025-09-29T20:16:30.925061Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/neon/Descargas/WhatsApp%20Image%202025-10-02%20at%209.36.15%20PM.jpeg" added="2025-10-02T21:36:21.890665Z" modified="2025-10-02T21:36:21.890668Z" visited="2025-10-02T21:36:21.890665Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/jpeg"/>
+        <bookmark:applications>
+          <bookmark:application name="Firefox" exec="&apos;firefox %u&apos;" modified="2025-10-02T21:36:21.890666Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/neon/Descargas/neon-OS-Lite-Edition-x86_64.iso" added="2025-10-03T20:13:11.169101Z" modified="2025-10-03T20:13:11.169105Z" visited="2025-10-03T20:13:11.169101Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/vnd.efi.iso"/>
+        <bookmark:applications>
+          <bookmark:application name="Firefox" exec="&apos;firefox %u&apos;" modified="2025-10-03T20:13:11.169103Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+</xbel>

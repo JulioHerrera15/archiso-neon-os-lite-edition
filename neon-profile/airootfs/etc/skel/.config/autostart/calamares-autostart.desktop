@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Name=Calamares Installer Autostart
+Exec=/usr/local/bin/calamares-launcher
+X-GNOME-Autostart-enabled=true
+NoDisplay=true

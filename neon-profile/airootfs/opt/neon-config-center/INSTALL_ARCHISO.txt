@@ -1,0 +1,24 @@
+# Instrucciones para incluir Neon OS Config Center en tu archiso
+
+1. Copia el directorio del proyecto a tu build de archiso, por ejemplo:
+   /home/neon/archiso-neon/airootfs/opt/neon-config-center
+
+2. Copia el ejecutable y el .desktop:
+   sudo install -Dm755 bin/neon-os-config-center /home/neon/archiso-neon/airootfs/usr/bin/neon-os-config-center
+   sudo install -Dm644 neon-os-config-center.desktop /home/neon/archiso-neon/airootfs/usr/share/applications/neon-os-config-center.desktop
+
+3. Copia el código del módulo para que el lanzador pueda encontrarlo:
+   sudo install -d /home/neon/archiso-neon/airootfs/opt/neon-config-center
+   sudo cp -r neon_os_config_center /home/neon/archiso-neon/airootfs/opt/neon-config-center/
+   # (Opcional) Copia los assets si quieres vistas previas:
+   sudo cp -r assets /home/neon/archiso-neon/airootfs/opt/neon-config-center/
+
+4. Asegúrate de tener las dependencias en tu archiso:
+   - python, python-gobject, gtk4, xfconf, polkit-gnome, pacman-contrib
+
+5. El usuario podrá lanzar el centro desde el menú o con:
+   neon-os-config-center
+
+6. (Opcional) Instala el icono personalizado en el tema hicolor del live:
+   sudo install -Dm644 assets/settings.png /home/neon/archiso-neon/airootfs/usr/share/icons/hicolor/128x128/apps/neon-os-config-center.png
+   # Opcional: refrescar caché de iconos en post-setup del live

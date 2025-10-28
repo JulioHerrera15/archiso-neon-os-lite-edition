@@ -1,0 +1,199 @@
+<?xml version="1.1" encoding="UTF-8"?>
+
+<channel name="xfce4-panel" version="1.0">
+  <property name="configver" type="int" value="2"/>
+  <property name="panels" type="array">
+    <value type="int" value="1"/>
+    <value type="int" value="2"/>
+    <property name="dark-mode" type="bool" value="true"/>
+    <property name="panel-1" type="empty">
+      <property name="position" type="string" value="p=7;x=31;y=539"/>
+      <property name="length" type="double" value="16.203703703703702"/>
+      <property name="position-locked" type="bool" value="true"/>
+      <property name="icon-size" type="uint" value="24"/>
+      <property name="size" type="uint" value="53"/>
+      <property name="plugin-ids" type="array">
+        <value type="int" value="10"/>
+        <value type="int" value="2"/>
+        <value type="int" value="7"/>
+        <value type="int" value="5"/>
+        <value type="int" value="20"/>
+        <value type="int" value="21"/>
+        <value type="int" value="9"/>
+      </property>
+      <property name="mode" type="uint" value="1"/>
+      <property name="border-width" type="uint" value="0"/>
+      <property name="nrows" type="uint" value="1"/>
+      <property name="enter-opacity" type="uint" value="100"/>
+      <property name="leave-opacity" type="uint" value="100"/>
+      <property name="length-adjust" type="bool" value="true"/>
+      <property name="enable-struts" type="bool" value="true"/>
+      <property name="background-style" type="uint" value="0"/>
+      <property name="background-rgba" type="array">
+        <value type="double" value="0"/>
+        <value type="double" value="0"/>
+        <value type="double" value="0"/>
+        <value type="double" value="0.80405405405405406"/>
+      </property>
+    </property>
+    <property name="panel-2" type="empty">
+      <property name="autohide-behavior" type="uint" value="1"/>
+      <property name="position" type="string" value="p=10;x=0;y=0"/>
+      <property name="length" type="uint" value="1"/>
+      <property name="position-locked" type="bool" value="true"/>
+      <property name="size" type="uint" value="55"/>
+      <property name="plugin-ids" type="array">
+        <value type="int" value="24"/>
+        <value type="int" value="12"/>
+        <value type="int" value="27"/>
+        <value type="int" value="13"/>
+        <value type="int" value="25"/>
+        <value type="int" value="26"/>
+        <value type="int" value="3"/>
+        <value type="int" value="1"/>
+        <value type="int" value="11"/>
+        <value type="int" value="4"/>
+      </property>
+      <property name="icon-size" type="uint" value="35"/>
+      <property name="enter-opacity" type="uint" value="100"/>
+      <property name="leave-opacity" type="uint" value="100"/>
+      <property name="background-style" type="uint" value="0"/>
+      <property name="background-rgba" type="array">
+        <value type="double" value="0"/>
+        <value type="double" value="0"/>
+        <value type="double" value="0"/>
+        <value type="double" value="0.84797297297297303"/>
+      </property>
+    </property>
+  </property>
+  <property name="plugins" type="empty">
+    <property name="plugin-2" type="string" value="tasklist">
+      <property name="grouping" type="uint" value="1"/>
+      <property name="show-tooltips" type="bool" value="true"/>
+      <property name="show-labels" type="bool" value="false"/>
+      <property name="show-handle" type="bool" value="false"/>
+    </property>
+    <property name="plugin-7" type="string" value="separator">
+      <property name="style" type="uint" value="1"/>
+      <property name="expand" type="bool" value="false"/>
+    </property>
+    <property name="plugin-12" type="string" value="separator"/>
+    <property name="plugin-13" type="string" value="launcher">
+      <property name="items" type="array">
+        <value type="string" value="17575566551.desktop"/>
+      </property>
+    </property>
+    <property name="plugin-9" type="string" value="notification-plugin"/>
+    <property name="plugin-10" type="string" value="whiskermenu">
+      <property name="view-mode" type="int" value="0"/>
+      <property name="position-search-alternate" type="bool" value="true"/>
+      <property name="launcher-icon-size" type="int" value="3"/>
+      <property name="menu-height" type="int" value="1080"/>
+      <property name="launcher-show-name" type="bool" value="true"/>
+      <property name="button-single-row" type="bool" value="true"/>
+      <property name="position-categories-horizontal" type="bool" value="false"/>
+      <property name="position-categories-alternate" type="bool" value="true"/>
+      <property name="position-profile-alternate" type="bool" value="true"/>
+      <property name="default-category" type="int" value="2"/>
+      <property name="recent" type="array">
+        <value type="string" value="code.desktop"/>
+        <value type="string" value="cups.desktop"/>
+        <value type="string" value="dev.warp.Warp.desktop"/>
+        <value type="string" value="neon-os-config-center.desktop"/>
+        <value type="string" value="avahi-discover.desktop"/>
+        <value type="string" value="xfce-wmtweaks-settings.desktop"/>
+        <value type="string" value="xfce-settings-manager.desktop"/>
+        <value type="string" value="xfce-workspaces-settings.desktop"/>
+        <value type="string" value="xfce-ui-settings.desktop"/>
+      </property>
+      <property name="button-icon" type="string" value="/usr/share/icons/hicolor/128x128/apps/neon-logo.png"/>
+      <property name="show-command-shutdown" type="bool" value="true"/>
+      <property name="show-command-menueditor" type="bool" value="false"/>
+      <property name="menu-opacity" type="int" value="100"/>
+      <property name="show-command-restart" type="bool" value="true"/>
+      <property name="show-command-profile" type="bool" value="false"/>
+    </property>
+    <property name="plugin-20" type="string" value="power-manager-plugin"/>
+    <property name="plugin-21" type="string" value="pulseaudio">
+      <property name="enable-keyboard-shortcuts" type="bool" value="true"/>
+      <property name="known-players" type="string" value="firefox"/>
+    </property>
+    <property name="plugin-24" type="string" value="thunar-tpa"/>
+    <property name="plugin-25" type="string" value="launcher">
+      <property name="items" type="array">
+        <value type="string" value="17575608179.desktop"/>
+      </property>
+    </property>
+    <property name="plugin-26" type="string" value="launcher">
+      <property name="items" type="array">
+        <value type="string" value="175756086310.desktop"/>
+      </property>
+    </property>
+    <property name="plugin-27" type="string" value="launcher">
+      <property name="items" type="array">
+        <value type="string" value="175756095011.desktop"/>
+      </property>
+    </property>
+    <property name="plugin-1" type="string" value="clock">
+      <property name="show-week-numbers" type="bool" value="false"/>
+      <property name="mode" type="uint" value="2"/>
+      <property name="tooltip-format" type="string" value="%A %d %B %Y"/>
+      <property name="digital-date-format" type="string" value="%b %d, %Y"/>
+      <property name="digital-date-font" type="string" value="Sans Bold 11"/>
+      <property name="digital-time-font" type="string" value="Sans 11"/>
+      <property name="digital-layout" type="uint" value="0"/>
+      <property name="timezone" type="string" value="America/Guatemala"/>
+    </property>
+    <property name="plugin-3" type="string" value="separator"/>
+    <property name="plugin-5" type="string" value="systray">
+      <property name="known-legacy-items" type="array">
+        <value type="string" value="miniaplicación gestor de la red"/>
+        <value type="string" value="la conexión de red cableada «conexión cableada 1» está activa"/>
+      </property>
+      <property name="icon-size" type="int" value="0"/>
+      <property name="menu-is-primary" type="bool" value="false"/>
+      <property name="single-row" type="bool" value="false"/>
+      <property name="hide-new-items" type="bool" value="false"/>
+      <property name="square-icons" type="bool" value="true"/>
+      <property name="symbolic-icons" type="bool" value="false"/>
+    </property>
+    <property name="plugin-4" type="string" value="weather">
+      <property name="location" type="empty">
+        <property name="name" type="string" value="Guatemala"/>
+        <property name="latitude" type="string" value="15.585555"/>
+        <property name="longitude" type="string" value="-90.345759"/>
+      </property>
+      <property name="msl" type="int" value="0"/>
+      <property name="timezone" type="string" value=""/>
+      <property name="offset" type="string" value="+00:00"/>
+      <property name="cache-max-age" type="int" value="172800"/>
+      <property name="power-saving" type="bool" value="true"/>
+      <property name="units" type="empty">
+        <property name="temperature" type="int" value="0"/>
+        <property name="pressure" type="int" value="0"/>
+        <property name="windspeed" type="int" value="0"/>
+        <property name="precipitation" type="int" value="0"/>
+        <property name="altitude" type="int" value="0"/>
+        <property name="apparent-temperature" type="int" value="2"/>
+      </property>
+      <property name="round" type="bool" value="true"/>
+      <property name="single-row" type="bool" value="false"/>
+      <property name="tooltip-style" type="int" value="0"/>
+      <property name="forecast" type="empty">
+        <property name="layout" type="int" value="1"/>
+        <property name="days" type="int" value="5"/>
+      </property>
+      <property name="theme-dir" type="string" value="/usr/share/xfce4/weather/icons/simplistic"/>
+      <property name="scrollbox" type="empty">
+        <property name="show" type="bool" value="true"/>
+        <property name="animate" type="bool" value="true"/>
+        <property name="lines" type="int" value="1"/>
+        <property name="color" type="string" value="rgba(0,0,0,0)"/>
+        <property name="use-color" type="bool" value="false"/>
+      </property>
+    </property>
+    <property name="plugin-11" type="string" value="separator">
+      <property name="style" type="uint" value="0"/>
+    </property>
+  </property>
+</channel>

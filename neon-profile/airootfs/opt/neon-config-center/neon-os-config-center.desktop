@@ -1,0 +1,12 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Neon OS Config Center
+Comment=Centro de configuración de Neon OS
+Exec=neon-os-config-center
+Icon=neon-os-config-center
+Terminal=false
+Categories=Settings;System;
+StartupNotify=true
+StartupWMClass=neon-os-config-center
+X-Desktop-File-Id=neon-os-config-center.desktop

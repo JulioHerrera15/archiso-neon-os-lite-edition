@@ -1,0 +1,4 @@
+[Added Associations]
+application/x-desktop=org.xfce.mousepad.desktop;
+application/vnd.kde.kxmlguirc=org.xfce.mousepad.desktop;
+application/xml=code.desktop;org.xfce.mousepad.desktop;

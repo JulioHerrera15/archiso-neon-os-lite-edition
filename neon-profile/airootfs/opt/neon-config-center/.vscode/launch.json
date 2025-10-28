@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Python: Neon OS Config Center",
+      "type": "python",
+      "request": "launch",
+      "module": "neon_os_config_center",
+      "justMyCode": true,
+      "console": "integratedTerminal"
+    }
+  ]
+}

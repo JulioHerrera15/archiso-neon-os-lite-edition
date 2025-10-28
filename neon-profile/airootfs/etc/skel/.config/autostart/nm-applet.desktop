@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=Network Manager Applet
+Comment=Manage network connections
+Exec=nm-applet
+Terminal=false
+Type=Application
+Icon=nm-device-ethernet
+StartupNotify=false
+X-GNOME-Autostart-Delay=5

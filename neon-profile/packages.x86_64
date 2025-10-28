@@ -1,0 +1,166 @@
+# Base del sistema
+alsa-utils
+amd-ucode
+intel-ucode
+arch-install-scripts
+archinstall
+base
+linux-zen
+linux-firmware
+grub
+efibootmgr
+sudo
+
+# Red
+networkmanager
+network-manager-applet
+dhcpcd
+iwd
+wpa_supplicant
+openssh
+firefox
+
+# Utilidades de sistema
+fastfetch
+vim
+nano
+man-db
+man-pages
+reflector
+rsync
+
+# Herramientas de disco
+dosfstools
+e2fsprogs
+ntfs-3g
+btrfs-progs
+f2fs-tools
+xfsprogs
+gptfdisk
+parted
+
+# Display y gráficos
+xorg-server
+xorg-xinit
+xorg-xauth
+xorg-xrandr
+mesa
+xf86-video-vesa
+xf86-video-fbdev
+xf86-input-libinput
+
+# XFCE
+xfce4
+xfce4-goodies
+xfce4-session
+xfce4-terminal
+thunar
+thunar-archive-plugin
+file-roller
+mousepad
+xfconf
+
+# sddm
+sddm
+
+# Tema y apariencia
+adwaita-icon-theme
+gtk3
+gtk4
+ttf-dejavu
+
+# Plymouth (TU personalización)
+plymouth
+
+# Audio
+pipewire
+pipewire-alsa
+pipewire-pulse
+pavucontrol
+
+# Polkit
+polkit
+polkit-gnome
+polkit-qt6
+
+# Utilidades de terminal
+xterm
+
+# Herramientas adicionales
+xdg-utils
+
+# Soporte de VM (opcional, puedes comentar si no necesitas)
+open-vm-tools
+xf86-input-vmmouse
+virtualbox-guest-utils
+xf86-video-qxl
+
+# Archiso específicos
+mkinitcpio
+mkinitcpio-archiso
+mkinitcpio-nfs-utils
+squashfs-tools
+syslinux
+
+# Utilidades de XFCE
+gvfs
+gvfs-mtp
+thunar-volman
+tumbler
+
+# Calamares y dependencias
+qt6-base
+qt6-wayland
+qt6-tools
+qt6-svg
+qt6-declarative
+qt6-translations
+yaml-cpp
+kpmcore
+boost-libs
+libxcb
+libxkbcommon
+xcb-util
+xcb-util-image
+xcb-util-keysyms
+xcb-util-renderutil
+xcb-util-wm
+xcb-util-cursor
+libxcursor
+libxrender
+libxi
+libxrandr
+libxinerama
+libxtst
+libsm
+libice
+
+# KDE Frameworks 6 (KF6) recomendados para Calamares
+kcrash
+kcoreaddons
+ki18n
+kconfig
+kwidgetsaddons
+kiconthemes
+kservice
+kio
+kjobwidgets
+ktextwidgets
+kxmlgui
+kitemviews
+kcompletion
+kglobalaccel
+kbookmarks
+kcodecs
+kconfigwidgets
+kdbusaddons
+kguiaddons
+knotifications
+ktexteditor
+kuserfeedback
+
+# Otras utilidades recomendadas
+parted
+util-linux
+lsb-release
+dbus

@@ -1,0 +1,5 @@
+#!/bin/bash
+pkexec env DISPLAY="$DISPLAY" \
+    XAUTHORITY="$XAUTHORITY" \
+    DBUS_SESSION_BUS_ADDRESS="$DBUS_SESSION_BUS_ADDRESS" \
+    /usr/bin/calamares "$@"

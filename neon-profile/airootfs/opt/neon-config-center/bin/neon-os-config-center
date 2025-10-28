@@ -1,0 +1,30 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+# Ejecutable para Neon OS Config Center
+# Intenta localizar la carpeta que contiene el paquete Python para añadirla al PYTHONPATH
+
+SCRIPT_DIR="$(dirname "$(readlink -f "$0")")"
+CWD="$(pwd)"
+
+declare -a CANDIDATES=(
+	"$CWD"
+	"$SCRIPT_DIR"
+	"$SCRIPT_DIR/.."
+	"$SCRIPT_DIR/../share/neon-os-config-center"
+	"$SCRIPT_DIR/../lib/neon-os-config-center"
+	"/opt/neon-config-center"
+	"/usr/share/neon-os-config-center"
+	"/usr/lib/neon-os-config-center"
+)
+
+for d in "${CANDIDATES[@]}"; do
+	if [ -r "$d/neon_os_config_center/__init__.py" ]; then
+		export PYTHONPATH="$d:${PYTHONPATH:-}"
+		# Use wrapper to set prgname and X11 program class before importing GTK
+		exec -a neon-os-config-center python3 "$d/run.py" "$@"
+	fi
+done
+
+# Fallback: try module run if wrapper is not available
+exec -a neon-os-config-center python3 -m neon_os_config_center "$@"

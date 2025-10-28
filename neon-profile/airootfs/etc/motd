@@ -1,0 +1,14 @@
+ ╔═══════════════════════════════════════════════╗
+ ║           Welcome to [38;2;23;147;209mNeon OS Live[0m             ║
+ ║                                               ║
+ ║    Powered by custom [35mneon-core[0m kernel        ║
+ ║    Version: 6.16.7.arch1-1                   ║
+ ║                                               ║
+ ║    To install Neon OS, run: [35marchinstall[0m      ║
+ ║    For help, visit: https://wiki.archlinux.org ║
+ ╚═══════════════════════════════════════════════╝
+
+For Wi-Fi, authenticate to the wireless network using the [35miwctl[0m utility.
+Ethernet, WLAN and WWAN interfaces using DHCP should work automatically.
+
+[46m [42m [44m [46m [41m [45m [40m [47m [46m [42m [44m [46m [41m [45m [40m [47m [46m [42m [44m [46m [41m [45m [40m [47m [46m [42m [44m [46m [41m [45m [40m [47m [46m [42m [44m [46m [41m [45m [40m [47m [0m

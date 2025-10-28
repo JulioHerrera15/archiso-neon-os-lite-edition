@@ -1,0 +1,12 @@
+NAME="neon OS Lite Edition"
+PRETTY_NAME="neon OS Lite Edition Live"
+ID=neon
+ID_LIKE=arch
+BUILD_ID=rolling
+ANSI_COLOR="1;36"
+HOME_URL="https://github.com/neon-os"
+DOCUMENTATION_URL="https://github.com/neon-os"
+SUPPORT_URL="https://github.com/neon-os"
+BUG_REPORT_URL="https://github.com/neon-os/issues"
+PRIVACY_POLICY_URL="https://github.com/neon-os"
+LOGO=neon-os
